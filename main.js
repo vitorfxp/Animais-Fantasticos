@@ -1,27 +1,15 @@
-// Mostre no console cada parágrado do site
+const img = document.querySelector('img')
 
-const p = document.querySelectorAll("p");
 
-p.forEach((i) => {
-  console.log("e um paragrafo", i);
-});
+function teste(event){
+    console.log(this)
+    console.log(event.currentTarget)
+}
 
-// Mostre o texto dos parágrafos no console
+img.addEventListener('click', teste)
 
-p.forEach((i) => {
-  console.log(i.innerText);
-});
+img.addEventListener('click', (event) => {
+    console.log(event.preventDefault())
+    console.log(event.currentTarget)
+})
 
-// Como corrigir os erros abaixo:
-const imgs = document.querySelectorAll("img");
-
-imgs.forEach((item, index) => {
-  console.log(item, index);
-});
-
-let i = 0;
-imgs.forEach(() => {
-  console.log(i++);
-});
-
-imgs.forEach(() => console.log(i++));
