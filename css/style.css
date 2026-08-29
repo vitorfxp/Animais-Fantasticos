@@ -109,6 +109,10 @@ body {
   grid-column: 2;
 }
 
+.animais-lista {
+  cursor: pointer;
+}
+
 .animais-lista::-webkit-scrollbar {
   width: 18px;
 }
@@ -145,22 +149,13 @@ body {
 }
 
 .faq-lista dt {
+  cursor: pointer;
   font-family: monospace;
   font-size: 1.25rem;
-  margin-top: 2rem;
+  margin-top: 1.25rem;
   margin-bottom: 0.5rem;
   color: #e54;
   font-weight: bold;
-}
-
-.faq-lista dt::after {
-  content: "";
-  position: relative;
-  top: 15px;
-  margin-left: 10px;
-  border-left: 4px solid transparent;
-  border-right: 4px solid transparent;
-  border-top: 4px solid #e54;
 }
 
 .faq-lista dd {
@@ -205,7 +200,6 @@ body {
   padding: 20px;
 }
 
-
 @media (max-width: 700px) {
   body {
     grid-template-columns: 1fr;
@@ -219,9 +213,11 @@ body {
     grid-template-columns: 100px 1fr;
     gap: 10px;
   }
+
   .animais-lista {
     grid-column: 1;
   }
+
   .faq-lista,
   .dados,
   .mapa {
@@ -236,4 +232,74 @@ body {
   .copy {
     margin-bottom: 0px;
   }
+}
+
+.js .js-tabcontent section {
+  display: none;
+  animation: show 0.5s forwards;
+}
+
+.js-tabcontent section.ativo {
+  display: block !important;
+}
+
+@keyframes show {
+  from {
+    opacity: 0;
+    transform: translate3d(-30px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.js .js-accordion dd {
+  display: none;
+}
+
+.js-accordion dt::after {
+  content: "";
+  position: relative;
+  top: -4px;
+  margin-left: 10px;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid #e54;
+  display: inline-block;
+  transition: rotate 0.3s ease;
+}
+
+.js-accordion dt.ativo::after {
+  rotate: 180deg;
+}
+
+.js .js-accordion dd.ativo {
+  display: block;
+  animation: accordion 0.5s forwards;
+}
+
+@keyframes accordion {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -30px, 0);
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 40px;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.js .js-scroll {
+  opacity: 0;
+  transform: translate3d(-30px, 0, 0);
+  transition: 0.3s;
+}
+
+.js .js-scroll.ativo {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition: 0.3s;
 }
