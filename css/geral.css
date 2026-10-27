@@ -245,7 +245,7 @@ body {
   display: block !important;
 }
 
-[data-tab="content"]section.ativo.show-right {
+[data-tab="content"] section.ativo.show-right {
   animation: show-right 0.5s forwards;
 }
 

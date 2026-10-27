@@ -25,7 +25,7 @@ export default function tooltip() {
   const mouse_leave = {
     handleEvent() {
       this.tooltipBox.remove();
-      this.element.removeEventListener("mouseleave", mouseLeave);
+      this.element.removeEventListener("mouseleave", mouse_leave);
     },
   };
 
