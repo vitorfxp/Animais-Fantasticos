@@ -4,6 +4,7 @@ import tabNav from "./tab-navegacao.js";
 import modal from "./modal.js";
 import tooltip from "./tooltip.js";
 import dropDownMenu from "./dropdown.js";
+import menuMobile from "./menu-mobile.js";
 
 tabNav();
 accordionNav();
@@ -12,3 +13,4 @@ scrollAnimation();
 modal();
 tooltip();
 dropDownMenu();
+menuMobile();
