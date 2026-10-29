@@ -5,7 +5,7 @@ export default function menuMobile() {
   const list = document.querySelector('[data-menu="list"]');
   const eventos = ["click", "touchstart"];
 
-  function openMenu(event) {
+  function openMenu() {
     list.classList.add("ativo");
     button.classList.add("ativo");
     outsideClick(list, eventos, () => {

@@ -28,6 +28,8 @@ export function scrollAnimation() {
       const isSectionVisible = topo - window.innerHeight * 0.6 < 0;
       if (isSectionVisible) {
         i.classList.add("ativo");
+      } else if (i.classList.contains("ativo")) {
+        i.classList.remove("ativo");
       }
     });
   }
