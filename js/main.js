@@ -1,9 +1,9 @@
 import accordionNav from "./modules/accordion.js";
 import dropDownMenu from "./modules/dropdown.js";
+import animaisFetch from "./modules/fetch-animais.js";
 import funcionamento from "./modules/funcionamento.js";
 import menuMobile from "./modules/menu-mobile.js";
 import modal from "./modules/modal.js";
-import numeros from "./modules/numeros.js";
 import { scrollAnimation, smoothScroll } from "./modules/scroll.js";
 import tabNav from "./modules/tab-navegacao.js";
 import tooltip from "./modules/tooltip.js";
@@ -16,5 +16,5 @@ modal();
 tooltip();
 dropDownMenu();
 menuMobile();
-numeros();
 funcionamento();
+animaisFetch();
