@@ -1,6 +1,7 @@
 import accordionNav from "./modules/accordion.js";
 import dropDownMenu from "./modules/dropdown.js";
 import animaisFetch from "./modules/fetch-animais.js";
+import btc from "./modules/fetch-btc.js";
 import funcionamento from "./modules/funcionamento.js";
 import menuMobile from "./modules/menu-mobile.js";
 import modal from "./modules/modal.js";
@@ -18,3 +19,4 @@ dropDownMenu();
 menuMobile();
 funcionamento();
 animaisFetch();
+btc();
