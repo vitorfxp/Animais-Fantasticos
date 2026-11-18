@@ -1,11 +1,12 @@
-import { smoothScroll, scrollAnimation } from "./scroll.js";
-import accordionNav from "./accordion.js";
-import tabNav from "./tab-navegacao.js";
-import modal from "./modal.js";
-import tooltip from "./tooltip.js";
-import dropDownMenu from "./dropdown.js";
-import menuMobile from "./menu-mobile.js";
-import numeros from "./numeros.js";
+import accordionNav from "./modules/accordion.js";
+import dropDownMenu from "./modules/dropdown.js";
+import funcionamento from "./modules/funcionamento.js";
+import menuMobile from "./modules/menu-mobile.js";
+import modal from "./modules/modal.js";
+import numeros from "./modules/numeros.js";
+import { scrollAnimation, smoothScroll } from "./modules/scroll.js";
+import tabNav from "./modules/tab-navegacao.js";
+import tooltip from "./modules/tooltip.js";
 
 tabNav();
 accordionNav();
@@ -16,3 +17,4 @@ tooltip();
 dropDownMenu();
 menuMobile();
 numeros();
+funcionamento();
