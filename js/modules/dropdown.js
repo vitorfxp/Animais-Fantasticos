@@ -1,18 +1,18 @@
 import outsideClick from "./outside.js";
 
 export default function dropDownMenu() {
-  const dropdownMenus = document.querySelectorAll('[data-dropdown]');
-  dropdownMenus.forEach(menu => {
-    ['touchstart', 'click'].forEach(userEvent => {
+  const dropdownMenus = document.querySelectorAll("[data-dropdown]");
+  dropdownMenus.forEach((menu) => {
+    ["click"].forEach((userEvent) => {
       menu.addEventListener(userEvent, handleClick);
     });
   });
 
   function handleClick(event) {
     event.preventDefault();
-    this.classList.add('active');
-    outsideClick(this, ['touchstart', 'click'], () => {
-      this.classList.remove('active');
+    this.classList.add("active");
+    outsideClick(this, ["touchstart", "click"], () => {
+      this.classList.remove("active");
     });
-  };
+  }
 }

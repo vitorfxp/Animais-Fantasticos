@@ -3,9 +3,10 @@ import outsideClick from "./outside.js";
 export default function menuMobile() {
   const button = document.querySelector('[data-menu="button"]');
   const list = document.querySelector('[data-menu="list"]');
-  const eventos = ["click", "touchstart"];
+  const eventos = ["touchstart", "click"];
 
-  function openMenu() {
+  function openMenu(event) {
+    event.preventDefault();
     list.classList.add("ativo");
     button.classList.add("ativo");
     outsideClick(list, eventos, () => {
