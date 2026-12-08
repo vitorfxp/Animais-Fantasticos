@@ -1,40 +1,43 @@
-export function smoothScroll() {
-  const links_internos = document.querySelectorAll(
-    '[data-menu="suave"] a[href^="#"]',
-  );
+class Scroll {
+  smoothScroll() {
+    const links_internos = document.querySelectorAll(
+      '[data-menu="suave"] a[href^="#"]',
+    );
 
-  function scrollSection(event) {
-    event.preventDefault();
-    const href = event.currentTarget.getAttribute("href");
-    const section = document.querySelector(href);
+    function scrollSection(event) {
+      event.preventDefault();
+      const href = event.currentTarget.getAttribute("href");
+      const section = document.querySelector(href);
 
-    section.scrollIntoView({
-      behavior: "smooth",
-      block: "start",
+      section.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    }
+
+    links_internos.forEach((i) => {
+      i.addEventListener("click", scrollSection);
     });
   }
+  scrollAnimation() {
+    const sections = document.querySelectorAll('[data-anime="scroll"]');
 
-  links_internos.forEach((i) => {
-    i.addEventListener("click", scrollSection);
-  });
-}
+    function animaScroll() {
+      sections.forEach((i) => {
+        const topo = i.getBoundingClientRect().top;
+        const isSectionVisible = topo - window.innerHeight * 0.6 < 0;
+        if (isSectionVisible) {
+          i.classList.add("ativo");
+        } else if (i.classList.contains("ativo")) {
+          i.classList.remove("ativo");
+        }
+      });
+    }
 
-export function scrollAnimation() {
-  const sections = document.querySelectorAll('[data-anime="scroll"]');
+    animaScroll();
 
-  function animaScroll() {
-    sections.forEach((i) => {
-      const topo = i.getBoundingClientRect().top;
-      const isSectionVisible = topo - window.innerHeight * 0.6 < 0;
-      if (isSectionVisible) {
-        i.classList.add("ativo");
-      } else if (i.classList.contains("ativo")) {
-        i.classList.remove("ativo");
-      }
-    });
+    window.addEventListener("scroll", animaScroll);
   }
-
-  animaScroll();
-
-  window.addEventListener("scroll", animaScroll);
 }
+
+export const scroll = new Scroll();
