@@ -1,4 +1,4 @@
-# 🐾 Animais Fantásticos
+# Animais Fantásticos
 
 > **Projeto de aprendizado:** este projeto foi desenvolvido por mim como parte do meu processo de estudo de JavaScript. Mais do que um site pronto, ele é um registro prático do que venho aprendendo: cada seção e cada interação foi uma oportunidade de entender melhor como a linguagem funciona no navegador.
 
@@ -6,13 +6,13 @@ Uma página web interativa que apresenta uma "enciclopédia" de animais fantást
 
 ---
 
-## 📚 Sobre o projeto
+## Sobre o projeto
 
 Este é um **projeto de estudo pessoal**, feito por mim, João Vitor Ferreira Ribeiro, com o objetivo de praticar JavaScript moderno na prática. A ideia é aplicar, em um único projeto, os principais conceitos da linguagem: manipulação do DOM, eventos, classes, módulos, requisições assíncronas e organização de código.
 
 Todo o JavaScript foi escrito à mão, dividido em módulos pequenos e reutilizáveis, cada um responsável por uma funcionalidade da página.
 
-## ✨ Funcionalidades e diferenciais
+## Funcionalidades e diferenciais
 
 - **Navegação por abas** entre os animais, com animação direcional na troca de conteúdo.
 - **FAQ em acordeão** para expandir e recolher perguntas.
@@ -28,14 +28,14 @@ Todo o JavaScript foi escrito à mão, dividido em módulos pequenos e reutiliz�
 - **Código modular**: cada funcionalidade vive em seu próprio arquivo ES Module, com utilitários reutilizáveis como `debounce`, `outsideClick` e `bindEvents`.
 - **Build com Webpack** e padronização de código com **ESLint**.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - **HTML5** e **CSS3** (layout, animações e componentes de interface)
 - **JavaScript (ES6+)** com **ES Modules**
 - **Webpack 5** para empacotamento
 - **ESLint** para padronização e qualidade do código
 
-## 📁 Estrutura do projeto
+## Estrutura do projeto
 
 ```
 animais-fantasticos/
@@ -74,7 +74,7 @@ animais-fantasticos/
 └── package.json
 ```
 
-## 🚀 Como executar
+## Como executar
 
 Pré-requisito: ter o **Node.js** instalado.
 
@@ -91,7 +91,7 @@ npm run build
 
 Depois, abra o `index.html` com um servidor local (por exemplo, a extensão **Live Server** do VS Code, ou `npx serve`). O uso de um servidor é recomendado porque a página faz `fetch` de arquivos locais e usa caminhos absolutos para CSS e imagens.
 
-## 🎯 O que pratiquei neste projeto
+## O que pratiquei neste projeto
 
 - Seleção e manipulação de elementos do DOM
 - Eventos: clique, scroll, mouse, touch, resize
@@ -100,10 +100,10 @@ Depois, abra o `index.html` com um servidor local (por exemplo, a extensão **Li
 - Modularização com ES Modules e ferramentas de build
 - Animação de interface com CSS e JavaScript
 
-## 👤 Autor
+## Autor
 
 Desenvolvido por mim, **João Vitor Ferreira Ribeiro** ([vitorfxp](https://github.com/vitorfxp)) — como projeto de aprendizado de JavaScript.
 
-## 📄 Licença
+## Licença
 
 Este projeto está sob a licença **MIT** (veja o arquivo [LICENSE](./LICENSE)).
